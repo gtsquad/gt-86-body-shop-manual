@@ -1,0 +1,82 @@
+<!-- $Id: global.html,v 1.2 2010/10/25 04:18:20 kse-narumi Exp $ -->
+<!--========================================================================-->
+<!-- for Translation                                                        -->
+<!--  title(element)                                                        -->
+<!--  000 Outline ON(argument)                                              -->
+<!--  001 Outline OFF(argument)                                             -->
+<!--  002 Toyota TechDoc                          -->
+<!--  003 Top                                                               -->
+<!--  004 Back                                                              -->
+<!--  005 New                                                               -->
+<!--  006 logo (attribute)                                                  -->
+<!--========================================================================-->
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Toyota TechDoc</title>
+<meta http-equiv="Content-Style-Type" content="text/css">
+<link href="global_data/global.css" rel="stylesheet" type="text/css">
+<script language="javascript">
+<!---
+var g_name ="closeNavi";
+var link = "Outline ON";  //000
+var link2 = "Outline OFF"; //001
+var linkStr = null;
+function init() {
+	dispNavi.innerHTML = "<a class='window-control-button' href='#dummy' style='width: 120px; visibility: visible; display: inline' onclick='moveNavi(\""+g_name+"\")' name='"+g_name+"'>"+link2+"</a>";
+}
+function moveNavi(navi) {
+	var img;
+	if(navi=="openNavi") {
+//	        img = "<img src='../../../image/b_navi2.png' border='0'>";
+		parent.frame1.cols="25%,*";
+		g_name = "closeNavi";
+		linkStr = link2;
+	}	else {
+//		img = "<img src='../../../image/b_navi1.png' border='0'>";
+		parent.frame1.cols="0%,*";
+		g_name ="openNavi";
+		linkStr = link;
+	}
+	dispNavi.innerHTML = "<a class='window-control-button' href='#dummy' style='width: 120px; visibility: visible; display: inline' onclick='moveNavi(\"" +g_name+ "\")' name='" +g_name+"'>" + linkStr + "</a>";
+}
+//--->
+</script>
+</head>
+<body onload="init()">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+	<tbody><tr>
+		<td width="180px"><img alt="logo" src="global_data/logo.png" class="logo"></td><!-- 006 -->
+		<td colspan="4"><p class="system-name">Toyota TechDoc</p></td><!-- 002 -->
+	</tr>
+	<tr>
+	  <td align="left">
+		  <table cellpadding="0" cellspacing="0" border="0" width="120px">
+			<tbody><tr>
+				<td class="window-control-button"><div id="dispNavi"><a class="window-control-button" href="#dummy" style="width: 120px; visibility: visible; display: inline" onclick='moveNavi("closeNavi")' name="closeNavi">Outline OFF</a></div></td>
+			</tr>
+		  </tbody></table>
+	  </td>
+	  <td align="right">
+		<table cellpadding="0" cellspacing="0" border="0" width="100px">
+			<tbody><tr>
+				<td class="popup-button"><a class="popup-button" href="http://www.toyota-tech.eu/xcvrty3/PZ471Z2090CA_v1/SC2090E/rm2090e/MANUAL.HTM/rm2090e/brm/index.html" target="_top">Top</a></td><!-- 003 -->
+			</tr>
+		</tbody></table></td>
+	  <td align="center">
+		<table cellpadding="0" cellspacing="0" border="0" width="100px">
+			<tbody><tr>
+				<td class="popup-button"><a class="popup-button" href="#back" onclick="parent.history.back();return false;">Back</a></td><!-- 004 -->
+			</tr>
+		</tbody></table>
+	  </td>
+	  <td align="left">
+		<table cellpadding="0" cellspacing="0" border="0" width="100px">
+			<tbody><tr>
+				<td class="popup-button"><a class="popup-button" href="#dummy" onclick="window.open('../../index.html', '_blank', 'width=950,height=620,top=30,left=30,status=yes,menubar=yes,resizable=yes,scrollbars=yes');return false;">New</a></td><!-- 005 -->
+			</tr>
+		</tbody></table>
+	  </td>
+	</tr>
+</tbody></table>
+
+</body></html>

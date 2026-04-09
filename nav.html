@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Navigation</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; font-size: 0.78rem; background: #1e1e1e; color: #ddd; height: 100vh; overflow-y: auto; }
+    a.home { display: block; background: #c00; color: #fff; text-align: center; padding: 0.5rem; font-weight: bold; font-size: 0.85rem; text-decoration: none; letter-spacing: 0.05em; }
+    a.home:hover { background: #a00; }
+    .section { margin-top: 0.4rem; }
+    .section-title { background: #333; color: #aaa; padding: 0.35rem 0.6rem; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: bold; }
+    ul { list-style: none; }
+    ul li a { display: block; padding: 0.3rem 0.8rem; color: #ccc; text-decoration: none; border-bottom: 1px solid #2a2a2a; line-height: 1.3; }
+    ul li a:hover { background: #2e2e2e; color: #fff; }
+    ul li a.active { background: #c00; color: #fff; }
+  </style>
+  <script>
+    function setActive() {
+      var top = window.top.location.href;
+      document.querySelectorAll('ul li a').forEach(function(a) {
+        if (top.indexOf(a.getAttribute('data-page')) !== -1) {
+          a.classList.add('active');
+        }
+      });
+    }
+    window.onload = setActive;
+  </script>
+</head>
+<body>
+  <a class="home" href="index.html" target="_top">&#8962; GT-86 Manual</a>
+
+  <div class="section">
+    <div class="section-title">General Information</div>
+    <ul>
+      <li><a href="General information/ABOUT THIS VEHICLE1.html" data-page="ABOUT THIS VEHICLE1" target="_top">About This Vehicle 1</a></li>
+      <li><a href="General information/ABOUT THIS VEHICLE2.html" data-page="ABOUT THIS VEHICLE2" target="_top">About This Vehicle 2</a></li>
+      <li><a href="General information/ABOUT THIS VEHICLE3.html" data-page="ABOUT THIS VEHICLE3" target="_top">About This Vehicle 3</a></li>
+      <li><a href="General information/HOW TO USE THIS MANUAL1.html" data-page="HOW TO USE THIS MANUAL1" target="_top">How to Use This Manual 1</a></li>
+      <li><a href="General information/HOW TO USE THIS MANUAL2.html" data-page="HOW TO USE THIS MANUAL2" target="_top">How to Use This Manual 2</a></li>
+      <li><a href="General information/HOW TO USE THIS MANUAL3.html" data-page="HOW TO USE THIS MANUAL3" target="_top">How to Use This Manual 3</a></li>
+      <li><a href="General information/WHEN REMOVING,INSTALLING,REPAIRING OR REPLACING PARTS1.html" data-page="REPLACING PARTS1" target="_top">Removing / Installing Parts 1</a></li>
+      <li><a href="General information/WHEN REMOVING,INSTALLING,REPAIRING OR REPLACING PARTS2.html" data-page="REPLACING PARTS2" target="_top">Removing / Installing Parts 2</a></li>
+      <li><a href="General information/WHEN REMOVING,INSTALLING,REPAIRING OR REPLACING PARTS3.html" data-page="REPLACING PARTS3" target="_top">Removing / Installing Parts 3</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS1.html" data-page="PRECAUTIONS1" target="_top">Work Notices &amp; Precautions 1</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS2.html" data-page="PRECAUTIONS2" target="_top">Work Notices &amp; Precautions 2</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS3.html" data-page="PRECAUTIONS3" target="_top">Work Notices &amp; Precautions 3</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS4.html" data-page="PRECAUTIONS4" target="_top">Work Notices &amp; Precautions 4</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS5.html" data-page="PRECAUTIONS5" target="_top">Work Notices &amp; Precautions 5</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS6.html" data-page="PRECAUTIONS6" target="_top">Work Notices &amp; Precautions 6</a></li>
+      <li><a href="General information/WORK NOTICES AND PRECAUTIONS7.html" data-page="PRECAUTIONS7" target="_top">Work Notices &amp; Precautions 7</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Body Dimensions</div>
+    <ul>
+      <li><a href="Body dimensions/MEASURING INFORMATION.html" data-page="MEASURING INFORMATION" target="_top">Measuring Information</a></li>
+      <li><a href="Body dimensions/ENGINE COMPARTMENT.html" data-page="ENGINE COMPARTMENT.html" target="_top">Engine Compartment</a></li>
+      <li><a href="Body dimensions/ENGINE COMPARTMENT REFERENCE VALUES1.html" data-page="ENGINE COMPARTMENT REFERENCE VALUES1" target="_top">Engine Compartment Ref. Values</a></li>
+      <li><a href="Body dimensions/FRONT DOOR.html" data-page="FRONT DOOR" target="_top">Front Door</a></li>
+      <li><a href="Body dimensions/LUGGAGE DOOR.html" data-page="LUGGAGE DOOR" target="_top">Luggage Door</a></li>
+      <li><a href="Body dimensions/FRONT SUSPENSION CROSSMEMBER1.html" data-page="FRONT SUSPENSION CROSSMEMBER1" target="_top">Front Suspension Crossmember 1</a></li>
+      <li><a href="Body dimensions/FRONT SUSPENSION CROSSMEMBER2.html" data-page="FRONT SUSPENSION CROSSMEMBER2" target="_top">Front Suspension Crossmember 2</a></li>
+      <li><a href="Body dimensions/REAR SUSPENSION CROSSMEMBER.html" data-page="REAR SUSPENSION CROSSMEMBER.html" target="_top">Rear Suspension Crossmember 1</a></li>
+      <li><a href="Body dimensions/REAR SUSPENSION CROSSMEMBER2.html" data-page="REAR SUSPENSION CROSSMEMBER2" target="_top">Rear Suspension Crossmember 2</a></li>
+      <li><a href="Body dimensions/UNDER BODY1.html" data-page="UNDER BODY1" target="_top">Under Body 1</a></li>
+      <li><a href="Body dimensions/UNDER BODY2.html" data-page="UNDER BODY2" target="_top">Under Body 2</a></li>
+      <li><a href="Body dimensions/UNDER BODY REFERENCE VALUES.html" data-page="UNDER BODY REFERENCE VALUES" target="_top">Under Body Reference Values</a></li>
+      <li><a href="Body dimensions/OTHER REFERENCE VALUES.html" data-page="OTHER REFERENCE VALUES" target="_top">Other Reference Values</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Body Repair</div>
+    <ul>
+      <li><a href="Body Repair/FIT STANDARD  ADJUSTMENT METHOD.html" data-page="FIT STANDARD" target="_top">Fit Standard &amp; Adjustment</a></li>
+      <li><a href="Body Repair/SPECIFIED TORQUE.html" data-page="SPECIFIED TORQUE" target="_top">Specified Torque</a></li>
+      <li><a href="Body Repair/CAUTION LABEL.html" data-page="CAUTION LABEL" target="_top">Caution Label</a></li>
+      <li><a href="Body Repair/RADIATOR LOWER SUPPORT.html" data-page="RADIATOR LOWER SUPPORT" target="_top">Radiator Lower Support</a></li>
+      <li><a href="Body Repair/RADIATOR SIDE SUPPORT.html" data-page="RADIATOR SIDE SUPPORT" target="_top">Radiator Side Support</a></li>
+      <li><a href="Body Repair/RADIATOR SUPPORT.html" data-page="RADIATOR SUPPORT.html" target="_top">Radiator Support</a></li>
+      <li><a href="Body Repair/FRONT FENDER MOUNTING BRACKET.html" data-page="FRONT FENDER MOUNTING BRACKET" target="_top">Front Fender Mounting Bracket</a></li>
+      <li><a href="Body Repair/FRONT FENDER APRON.html" data-page="FRONT FENDER APRON" target="_top">Front Fender Apron</a></li>
+      <li><a href="Body Repair/FRONT SIDE MEMBER1.html" data-page="FRONT SIDE MEMBER1" target="_top">Front Side Member 1</a></li>
+      <li><a href="Body Repair/FRONT SIDE MEMBER2.html" data-page="FRONT SIDE MEMBER2" target="_top">Front Side Member 2</a></li>
+      <li><a href="Body Repair/FRONT SIDE MEMBER3.html" data-page="FRONT SIDE MEMBER3" target="_top">Front Side Member 3</a></li>
+      <li><a href="Body Repair/COWL TOP TO APRON BRACE.html" data-page="COWL TOP TO APRON BRACE" target="_top">Cowl Top to Apron Brace</a></li>
+      <li><a href="Body Repair/FRONT BODY PILLAR LOWER GUSSET.html" data-page="FRONT BODY PILLAR LOWER GUSSET" target="_top">Front Body Pillar Lower Gusset</a></li>
+      <li><a href="Body Repair/FRONT BODY PILLAR.html" data-page="FRONT BODY PILLAR.html" target="_top">Front Body Pillar</a></li>
+      <li><a href="Body Repair/CENTER BODY PILLAR.html" data-page="CENTER BODY PILLAR" target="_top">Center Body Pillar</a></li>
+      <li><a href="Body Repair/ROCKER OUTER PANEL.html" data-page="ROCKER OUTER PANEL" target="_top">Rocker Outer Panel</a></li>
+      <li><a href="Body Repair/ROOF PANEL.html" data-page="ROOF PANEL" target="_top">Roof Panel</a></li>
+      <li><a href="Body Repair/QUARTER PANEL.html" data-page="QUARTER PANEL.html" target="_top">Quarter Panel</a></li>
+      <li><a href="Body Repair/QUARTER PANEL END HOUSING.html" data-page="QUARTER PANEL END HOUSING" target="_top">Quarter Panel End Housing</a></li>
+      <li><a href="Body Repair/QUARTER WHEEL HOUSING OUTER PANEL.html" data-page="QUARTER WHEEL HOUSING OUTER PANEL" target="_top">Quarter Wheel Housing Outer Panel</a></li>
+      <li><a href="Body Repair/REAR FLOOR PAN.html" data-page="REAR FLOOR PAN" target="_top">Rear Floor Pan</a></li>
+      <li><a href="Body Repair/REAR FLOOR SIDE PANEL.html" data-page="REAR FLOOR SIDE PANEL" target="_top">Rear Floor Side Panel</a></li>
+      <li><a href="Body Repair/REAR FLOOR SIDE MEMBER.html" data-page="REAR FLOOR SIDE MEMBER" target="_top">Rear Floor Side Member</a></li>
+      <li><a href="Body Repair/BODY LOWER BACK PANEL.html" data-page="BODY LOWER BACK PANEL" target="_top">Body Lower Back Panel</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Painting &amp; Coating</div>
+    <ul>
+      <li><a href="Painting coating/BODY PANEL SEALING.html" data-page="BODY PANEL SEALING" target="_top">Body Panel Sealing</a></li>
+      <li><a href="Painting coating/BODY PANEL UNDERCOATING.html" data-page="BODY PANEL UNDERCOATING" target="_top">Body Panel Undercoating</a></li>
+      <li><a href="Painting coating/BODY PANEL ANTI-RUST AGENT MATERIAL.html" data-page="ANTI-RUST" target="_top">Anti-Rust Agent Material</a></li>
+      <li><a href="Painting coating/BODY PANEL ANTI-CHIPPING PAINT.html" data-page="ANTI-CHIPPING" target="_top">Anti-Chipping Paint</a></li>
+      <li><a href="Painting coating/SILENCER SHEET.html" data-page="SILENCER SHEET" target="_top">Silencer Sheet</a></li>
+    </ul>
+  </div>
+</body>
+</html>
