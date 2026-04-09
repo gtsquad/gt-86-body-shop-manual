@@ -1,15 +1,56 @@
-<html><head>
+<!DOCTYPE html>
+<html>
+<head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta http-equiv="Content-Script-Type" content="text/javascript">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Toyota TechDoc</title>
   <link href="ABOUT%20THIS%20VEHICLE3_failai/frame.css" rel="stylesheet" type="text/css" media="all">
   <script src="ABOUT%20THIS%20VEHICLE3_failai/jaspa.js"></script>
-  </head>
-		<frameset framespacing="0" border="0" frameborder="0" cols="18%,17%,*" name="frame1">
-    <frame name="nav" src="../nav.html" scrolling="auto">
-    <frame name="local" src="ABOUT%20THIS%20VEHICLE3_failai/local_rm0000000tf006x.html">
-    <frame name="contents" src="ABOUT%20THIS%20VEHICLE3_failai/rm0000000tf006x.html">
-</frameset>
+  <style>
+    html, body { height: 100%; margin: 0; padding: 0; overflow: hidden; }
+    #layout { display: flex; height: 100vh; }
+    .panel { overflow: hidden; transition: width 0.2s ease, min-width 0.2s ease; display: flex; flex-direction: column; }
+    #nav-panel  { width: 200px; min-width: 200px; border-right: 2px solid #333; }
+    #toc-panel  { width: 190px; min-width: 190px; border-right: 1px solid #bbb; }
+    #main-panel { flex: 1; min-width: 0; }
+    .panel.hidden { width: 0 !important; min-width: 0 !important; }
+    iframe { border: none; width: 100%; flex: 1; display: block; }
+    #togglebar { display: flex; flex-direction: column; align-items: center; background: #1a1a1a; border-right: 1px solid #333; padding: 4px 0; gap: 4px; }
+    .tbtn { background: none; border: 1px solid #444; border-radius: 3px; color: #aaa; cursor: pointer; padding: 6px 5px; font-size: 15px; line-height: 1; width: 28px; }
+    .tbtn:hover { color: #fff; background: #444; }
+    .tbtn.active { color: #fff; border-color: #c00; background: #330000; }
+  </style>
+  <script>
+    function togglePanel(id, btn) {
+      var panel = document.getElementById(id);
+      panel.classList.toggle('hidden');
+      btn.classList.toggle('active');
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.innerWidth < 768) {
+        document.getElementById('nav-panel').classList.add('hidden');
+        document.getElementById('toc-panel').classList.add('hidden');
+        document.getElementById('btn-nav').classList.remove('active');
+        document.getElementById('btn-toc').classList.remove('active');
+      }
+    });
+  </script>
+</head>
+<body>
+  <div id="layout">
+    <div class="panel" id="nav-panel">
+      <iframe src="../nav.html" name="nav"></iframe>
+    </div>
+    <div id="togglebar">
+      <button class="tbtn active" id="btn-nav" onclick="togglePanel('nav-panel', this)" title="Toggle navigation">&#9776;</button>
+      <button class="tbtn active" id="btn-toc" onclick="togglePanel('toc-panel', this)" title="Toggle page TOC">&#9783;</button>
+    </div>
+    <div class="panel" id="toc-panel">
+      <iframe src="ABOUT%20THIS%20VEHICLE3_failai/local_rm0000000tf006x.html" name="local"></iframe>
+    </div>
+    <div class="panel" id="main-panel">
+      <iframe src="ABOUT%20THIS%20VEHICLE3_failai/rm0000000tf006x.html" name="contents"></iframe>
+    </div>
+  </div>
+</body>
 </html>
-
-
